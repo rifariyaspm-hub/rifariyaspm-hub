@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Rifa 👋
+Final-year B.Tech student in Electronics and Communication Engineering at AWH Engineering College, Kozhikode, Kerala.
 
-<!--
-**rifariyaspm-hub/rifariyaspm-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I'm working on
+- 🚦 **Final year project:** AI-based smart traffic management with an adaptive pedestrian crossing and a directional audio beacon for accessibility
+- 📚 **Seminar:** GaN and SiC power electronics
 
-Here are some ideas to get you started:
+## Projects
+- 🔐 RFID door lock using Arduino Uno
+- More coming soon, I'm adding my past work here
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+Embedded systems, IoT, antennas and networking, power electronics, accessibility tech
+
+## Skills and workshops
+- Arduino (workshop, ECE Department)
+- UI/UX design ("Sketch to Screen" workshop)
+
+## Languages
+English, Malayalm
+
+## Let's connect
+- 📍 Kozhikode, India
+- 💬 Happy to collaborate on hardware and accessibility projects
